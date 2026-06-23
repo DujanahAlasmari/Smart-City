@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeCity AI | نظام رصد التجمعات الذكي</title>
+    <link rel="stylesheet" href="smart.css">
+</head>
+<body>
+
+    <header>
+    <div class="logo">SafeCity <span>AI</span></div>
+    <nav>
+        <a href="#features">المميزات</a>
+        <a href="#simulation">المحاكاة التفاعلية</a>
+    </nav>
+</header>
+
+    <section class="hero">
+    <div class="hero-content">
+        <h1>مستقبل الأمن والسلامة في <span class="highlight">المدن الذكية</span></h1>
+        <p>نظام برمجيات متقدم لدمج كاميرات المرور برؤية الحاسوب (Computer Vision) لرصد التجمعات غير المصرح بها بالحدائق وإرسال إشارات فورية لغرف التحكم.</p>
+        <a href="#simulation" class="btn-primary">شاهد المحاكاة الحية</a>
+    </div>
+</section>
+
+    <section id="features" class="workflow-section">
+        <h2>آلية عمل النظام (Use Case)</h2>
+        <p class="section-subtitle">كيف يتحول البث المباشر لكاميرات المرور إلى إشارة أمنية ذكية؟</p>
+        
+        <div class="workflow-grid">
+            <div class="card">
+                <div class="icon">📸</div>
+                <h3>1. رصد اللقطة</h3>
+                <p>تستقبل الخوارزمية البث الحي من كاميرات المرور المحيطة بالحديقة وتحلله إطاراً بإطار.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🧠</div>
+                <h3>2. معالجة الذكاء الاصطناعي</h3>
+                <p>تقوم نماذج تعلم الآلة (AI) بتحديد كثافة الأفراد ورصد أي تجمعات مشبوهة فوراً.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🚨</div>
+                <h3>3. إرسال الإشارة</h3>
+                <p>يتم تشفير وتوجيه إشارة إنذار فوري (Trigger) إلى غرف العمليات ودوريات المرور القريبة عبر الـ API.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="simulation" class="sim-section">
+        <h2>شاشات التحكم التفاعلية (محاكاة للنظام)</h2>
+        <p class="section-subtitle">اضغط على الزر أدناه لتجربة كيف يرى النظام الحديقة ويرصد التجمع برمجياً</p>
+        
+        <div class="sim-container">
+            <div class="camera-feed">
+                <div class="park-bg">
+                    <div class="crowd-group" id="crowd">
+                        <span class="person">👤</span><span class="person">👤</span><span class="person">👤</span><span class="person">👤</span><span class="person">👤</span>
+                    </div>
+                    <div class="bounding-box" id="boundingBox">
+                        <span class="box-label">تم رصد تجمع غير مصرح به 98%</span>
+                    </div>
+                </div>
+                <div class="status-bar" id="statusBar">الحالة: مراقبة مستمرة...</div>
+            </div>
+            
+            <div class="control-panel">
+                <h3>لوحة تحكم المشغل</h3>
+                <button id="runSimBtn" class="btn-sim">تشغيل خوارزمية الرصد ⚡</button>
+                
+                <div class="signal-alert" id="signalAlert">
+                    <h4>📡 إشارة صادرة:</h4>
+                    <p>تم إرسال التنبيه المشفر إلى غرفة عمليات المرور بنجاح.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section class="project-footer-info">
+        <h2>نظام الآمن الذكي للمدن المستقبلية</h2>
+        <p>تم تطوير هذا النموذج الأولي لإثبات كفاءة خوارزميات رؤية الحاسوب في إدارة الرصد المروري والأمني فورياً.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 SafeCity AI. مشروع أنظمة المدن الذكية.</p>
+    </footer>
+
+    <script src="smart.js"></script>
+</body>
+</html>
+
+    
